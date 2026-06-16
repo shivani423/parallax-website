@@ -7,7 +7,7 @@ A beautiful and responsive Parallax Scrolling Website built using only HTML and 
 🔗 Add your GitHub Pages link here
 
 Example:
-https://yourusername.github.io/parallax-website/
+https://shivani423.github.io/parallax-website/
 
 ---
 
